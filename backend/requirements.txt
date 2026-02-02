@@ -1,0 +1,12 @@
+dart-fss
+pykrx
+pykis
+python-dotenv
+pandas
+requests
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pytest
+finance-datareader
